@@ -1,0 +1,315 @@
+[
+ {
+  "key": "a1",
+  "root": "s9-audi-a1-page",
+  "series": "audi_a1",
+  "page": "a1_data",
+  "html": "audi_a1_supabase_token_<날짜>.html",
+  "kr": "A1",
+  "en": "A1",
+  "hero": "8X",
+  "gens": 1,
+  "gen_keys": [
+   "audi_a1_8x"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/f831fcecbed86.png"
+ },
+ {
+  "key": "a3",
+  "root": "s9-audi-a3-page",
+  "series": "audi_a3",
+  "page": "a3_data",
+  "html": "audi_a3_supabase_token_<날짜>.html",
+  "kr": "A3",
+  "en": "A3",
+  "hero": "8Y",
+  "gens": 3,
+  "gen_keys": [
+   "audi_a3_8y",
+   "audi_a3_8v",
+   "audi_a3_8p"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/c56489172912e.png"
+ },
+ {
+  "key": "a4",
+  "root": "s9-audi-a4-page",
+  "series": "audi_a4",
+  "page": "a4_data",
+  "html": "audi_a4_supabase_token_<날짜>.html",
+  "kr": "A4",
+  "en": "A4",
+  "hero": "B9",
+  "gens": 3,
+  "gen_keys": [
+   "audi_a4_b9",
+   "audi_a4_b8",
+   "audi_a4_b7"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/29275f27d1599.png"
+ },
+ {
+  "key": "a5",
+  "root": "s9-audi-a5-page",
+  "series": "audi_a5",
+  "page": "a5_data",
+  "html": "audi_a5_supabase_token_<날짜>.html",
+  "kr": "A5",
+  "en": "A5",
+  "hero": "F5",
+  "gens": 2,
+  "gen_keys": [
+   "audi_a5_f5",
+   "audi_a5_8t"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/3f437dc3286fb.png"
+ },
+ {
+  "key": "a6",
+  "root": "s9-audi-a6-page",
+  "series": "audi_a6",
+  "page": "a6_data",
+  "html": "audi_a6_supabase_token_<날짜>.html",
+  "kr": "A6",
+  "en": "A6",
+  "hero": "C8",
+  "gens": 3,
+  "gen_keys": [
+   "audi_a6_c8",
+   "audi_a6_c7",
+   "audi_a6_c6"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/648ce89802b4e.png"
+ },
+ {
+  "key": "a7",
+  "root": "s9-audi-a7-page",
+  "series": "audi_a7",
+  "page": "a7_data",
+  "html": "audi_a7_supabase_token_<날짜>.html",
+  "kr": "A7",
+  "en": "A7",
+  "hero": "4K8",
+  "gens": 2,
+  "gen_keys": [
+   "audi_a7_4k8",
+   "audi_a7_4g8"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/a6be36e23f073.png"
+ },
+ {
+  "key": "a8",
+  "root": "s9-audi-a8-page",
+  "series": "audi_a8",
+  "page": "a8_data",
+  "html": "audi_a8_supabase_token_<날짜>.html",
+  "kr": "A8",
+  "en": "A8",
+  "hero": "D5",
+  "gens": 3,
+  "gen_keys": [
+   "audi_a8_d5",
+   "audi_a8_d4",
+   "audi_a8_d3"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/f15db9516ce3d.png"
+ },
+ {
+  "key": "q2",
+  "root": "s9-audi-q2-page",
+  "series": "audi_q2",
+  "page": "q2_data",
+  "html": "audi_q2_supabase_token_<날짜>.html",
+  "kr": "Q2",
+  "en": "Q2",
+  "hero": "GA",
+  "gens": 1,
+  "gen_keys": [
+   "audi_q2_ga"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/17d053bd3375e.png"
+ },
+ {
+  "key": "q3",
+  "root": "s9-audi-q3-page",
+  "series": "audi_q3",
+  "page": "q3_data",
+  "html": "audi_q3_supabase_token_<날짜>.html",
+  "kr": "Q3",
+  "en": "Q3",
+  "hero": "F3",
+  "gens": 2,
+  "gen_keys": [
+   "audi_q3_f3",
+   "audi_q3_8u"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/9a501da73b4cf.png"
+ },
+ {
+  "key": "q5",
+  "root": "s9-audi-q5-page",
+  "series": "audi_q5",
+  "page": "q5_data",
+  "html": "audi_q5_supabase_token_<날짜>.html",
+  "kr": "Q5",
+  "en": "Q5",
+  "hero": "FY",
+  "gens": 2,
+  "gen_keys": [
+   "audi_q5_fy",
+   "audi_q5_8r"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/340f73799b7ed.png"
+ },
+ {
+  "key": "q7",
+  "root": "s9-audi-q7-page",
+  "series": "audi_q7",
+  "page": "q7_data",
+  "html": "audi_q7_supabase_token_<날짜>.html",
+  "kr": "Q7",
+  "en": "Q7",
+  "hero": "4M",
+  "gens": 2,
+  "gen_keys": [
+   "audi_q7_4m",
+   "audi_q7_4l"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/9e9db689acaf0.png"
+ },
+ {
+  "key": "q8",
+  "root": "s9-audi-q8-page",
+  "series": "audi_q8",
+  "page": "q8_data",
+  "html": "audi_q8_supabase_token_<날짜>.html",
+  "kr": "Q8",
+  "en": "Q8",
+  "hero": "4M",
+  "gens": 1,
+  "gen_keys": [
+   "audi_q8_4m"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/f58b8db89951c.png"
+ },
+ {
+  "key": "etron",
+  "root": "s9-audi-etron-page",
+  "series": "audi_etron",
+  "page": "e-tron_data",
+  "html": "audi_e-tron_supabase_token_<날짜>.html",
+  "kr": "e-tron",
+  "en": "e-tron",
+  "hero": "GE",
+  "gens": 1,
+  "gen_keys": [
+   "audi_etron_ge"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/55d88edcce81e.png"
+ },
+ {
+  "key": "etrongt",
+  "root": "s9-audi-etrongt-page",
+  "series": "audi_etrongt",
+  "page": "e-trongt_data",
+  "html": "audi_e-trongt_supabase_token_<날짜>.html",
+  "kr": "e-tron GT",
+  "en": "e-tron GT",
+  "hero": "F8",
+  "gens": 1,
+  "gen_keys": [
+   "audi_etrongt_f8"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/3b2eb2dd5034b.png"
+ },
+ {
+  "key": "q4etron",
+  "root": "s9-audi-q4etron-page",
+  "series": "audi_q4etron",
+  "page": "q4e-tron_data",
+  "html": "audi_q4e-tron_supabase_token_<날짜>.html",
+  "kr": "Q4 e-tron",
+  "en": "Q4 e-tron",
+  "hero": "F4",
+  "gens": 1,
+  "gen_keys": [
+   "audi_q4etron_f4"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/4fdeed38db1f3.png"
+ },
+ {
+  "key": "q8etron",
+  "root": "s9-audi-q8etron-page",
+  "series": "audi_q8etron",
+  "page": "q8e-tron_data",
+  "html": "audi_q8e-tron_supabase_token_<날짜>.html",
+  "kr": "Q8 e-tron",
+  "en": "Q8 e-tron",
+  "hero": "GE",
+  "gens": 1,
+  "gen_keys": [
+   "audi_q8etron_ge"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/148bb2b649dc6.png"
+ },
+ {
+  "key": "q6etron",
+  "root": "s9-audi-q6etron-page",
+  "series": "audi_q6etron",
+  "page": "q6e-tron_data",
+  "html": "audi_q6e-tron_supabase_token_<날짜>.html",
+  "kr": "Q6 e-tron",
+  "en": "Q6 e-tron",
+  "hero": "GF",
+  "gens": 1,
+  "gen_keys": [
+   "audi_q6etron_gf"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/ea329b3f63a8d.png"
+ },
+ {
+  "key": "a6etron",
+  "root": "s9-audi-a6etron-page",
+  "series": "audi_a6etron",
+  "page": "a6e-tron_data",
+  "html": "audi_a6e-tron_supabase_token_<날짜>.html",
+  "kr": "A6 e-tron",
+  "en": "A6 e-tron",
+  "hero": "GH",
+  "gens": 1,
+  "gen_keys": [
+   "audi_a6etron_gh"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/cd5059bd77c79.png"
+ },
+ {
+  "key": "tt",
+  "root": "s9-audi-tt-page",
+  "series": "audi_tt",
+  "page": "tt_data",
+  "html": "audi_tt_supabase_token_<날짜>.html",
+  "kr": "TT",
+  "en": "TT",
+  "hero": "8S",
+  "gens": 1,
+  "gen_keys": [
+   "audi_tt_8s"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/516af1d320025.png"
+ },
+ {
+  "key": "r8",
+  "root": "s9-audi-r8-page",
+  "series": "audi_r8",
+  "page": "r8_data",
+  "html": "audi_r8_supabase_token_<날짜>.html",
+  "kr": "R8",
+  "en": "R8",
+  "hero": "4S",
+  "gens": 1,
+  "gen_keys": [
+   "audi_r8_4s"
+  ],
+  "img": "https://cdn.imweb.me/upload/S2021110253d18bba1286f/17ebd9362c086.png"
+ }
+]
