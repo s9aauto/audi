@@ -3,11 +3,9 @@
 `s9aauto/bmw` · `s9aauto/benz` 와 같은 구조입니다. 아임웹 코드 위젯에는 **로더 2줄**만 두고, 실제 화면·동작(CSS·JS)은 이 저장소의 `pages/` 파일이 jsDelivr로 서빙됩니다.
 파일을 고쳐 push 한 뒤 퍼지 주소를 한 번 열면 20개 차종 페이지가 한 번에 반영됩니다 (아임웹은 손대지 않음).
 
-> **현재 상태 (2026-12-15)**: 로더·차종 선택 화면·분리 도구까지 올라가 있고, `pages/<key>.css|js` 차종 번들 20개는 원본 HTML을 분리해 곧 추가합니다. 번들이 올라오기 전에는 아임웹 위젯을 바꾸지 마세요 (`?series=` 로 열면 '불러오지 못했습니다' 안내만 나옵니다).
-
 | 폴더 | 내용 |
 |---|---|
-| `pages/<key>.css` · `pages/<key>.js` | 차종별 번들 20개 (a1 a3 a4 a5 a6 a7 a8 · q2 q3 q5 q7 q8 · etron etrongt q4etron q8etron q6etron a6etron · tt r8) — 원본 `audi_<차종>_supabase_token_<날짜>.html` |
+| `pages/<key>.css` · `pages/<key>.js` | 차종별 번들 20개 (a1 a3 a4 a5 a6 a7 a8 · q2 q3 q5 q7 q8 · etron etrongt q4etron q8etron q6etron a6etron · tt r8) — 원본 `audi_<차종>_supabase_token_<날짜>.html` (261216 본: 아임웹 `/a4_data` 등 실제 페이지에 들어 있던 위젯을 그대로 회수해 분리 — 아임웹은 위젯의 style·script 를 사이트 공통 블록에 합쳐 두므로 경계를 잡아 재조립한 것, 비공개 보관) |
 | `pages/loader.js` | 한 페이지 로더 — `?series=` 로 차종 번들 선택, 없으면 차종 선택 화면 |
 | `pages/select.css` · `pages/select.js` | 아우디 차종 선택 화면 (아임웹 audi_select 위젯 디자인·검색·탭·이미지 그대로, 링크만 `?series=`) |
 | `tools/split_loader.py` | 단일 HTML → `pages/` 분리 스크립트 (토큰 리터럴 제거 · 차종 선택 주소를 로더 값으로) |
